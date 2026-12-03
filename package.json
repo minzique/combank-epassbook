@@ -1,6 +1,6 @@
 {
   "name": "combank-epassbook",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Unofficial client for Commercial Bank of Ceylon's ePassbook API. All 19 operations, DES/RSA/SHA-512 envelope, CLI included.",
   "type": "module",
   "main": "dist/client.js",
