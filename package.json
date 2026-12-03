@@ -1,0 +1,55 @@
+{
+  "name": "combank-epassbook",
+  "version": "0.1.0",
+  "description": "Unofficial client for Commercial Bank of Ceylon's ePassbook API. All 19 operations, DES/RSA/SHA-512 envelope, CLI included.",
+  "type": "module",
+  "main": "dist/client.js",
+  "types": "dist/client.d.ts",
+  "exports": {
+    ".": "./dist/client.js",
+    "./crypto": "./dist/crypto.js",
+    "./types": "./dist/types.js"
+  },
+  "bin": {
+    "epassbook": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "NODE_OPTIONS=--openssl-legacy-provider node --experimental-vm-modules node_modules/.bin/vitest run",
+    "prepublishOnly": "npm run build",
+    "cli": "node --openssl-legacy-provider --enable-source-maps dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "combank",
+    "commercial-bank",
+    "ceylon",
+    "epassbook",
+    "sri-lanka",
+    "banking",
+    "api-client"
+  ],
+  "author": "minzique",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/minzique/combank-epassbook.git"
+  },
+  "homepage": "https://github.com/minzique/combank-epassbook",
+  "bugs": {
+    "url": "https://github.com/minzique/combank-epassbook/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.1",
+    "@types/node": "^22.0.0"
+  }
+}
